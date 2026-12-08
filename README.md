@@ -42,7 +42,7 @@ When an image is unavailable, the page displays a styled placeholder instead.
 
 ## Local fonts
 
-JetBrains Mono regular and medium, Bonny, and Tritopani are stored in `assets/fonts/` and loaded locally.
+JetBrains Mono regular and medium, Bonny, and Tritopani are stored in `assets/fonts/` and loaded locally. The connected Dancing Script display font on the home-page title is served by Google Fonts.
 
 ## External services
 
