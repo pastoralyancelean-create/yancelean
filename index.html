@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yance Lean Pastoral — Arduino and web developer, IoT enthusiast, and award-winning photojournalist.">
+<meta name="theme-color" content="#101a14">
+<meta property="og:title" content="Yance Lean Pastoral — Developer & Photojournalist">
+<meta property="og:description" content="I build useful things with code, circuits, and a camera.">
+<meta property="og:type" content="website">
+<title>Yance Lean Pastoral — Developer & Photojournalist</title>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+    <i data-lucide="moon"></i>
+</button>
+
+<div id="progressBar"></div>
+
+<div class="page">
+
+    <!-- Navigation -->
+    <header class="site-nav">
+        <a class="nav-name" href="#home">Yance Lean Pastoral</a>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#works">Works</a>
+            <a href="#achievements">Awards</a>
+            <a href="artwork.html">Artwork</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-copy">
+            <p class="eyebrow">Portfolio &bull; 2026</p>
+            <h1 class="hero-title">Yance Lean Pastoral<span>.</span></h1>
+            <p class="hero-tagline">I build useful things with code, circuits, and a camera.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#works">Explore my work <i data-lucide="arrow-up-right"></i></a>
+                <a class="btn btn-ghost" href="artwork.html">View artwork</a>
+                <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            </div>
+        </div>
+        <div class="hero-photo media-fallback" data-fallback="Featured portrait">
+            <img src="angas.jpg" alt="Yance Lean Pastoral — featured portrait" fetchpriority="high">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <h2 class="section-title">about <span>me</span></h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Hi, I'm <strong>Yance Lean Pastoral</strong>, a passionate Arduino developer and web developer. I specialize in creating embedded systems and IoT projects using Arduino Uno — from automation systems to sensor-based projects, I bring hardware to life with code.</p>
+                <p>I also craft modern, responsive websites with smooth animations, clean UI, and optimized performance. I combine my skills in hardware and software to create innovative solutions.</p>
+                <p>Beyond the code, I'm an <strong>award-winning photojournalist</strong> with multiple district and regional titles, plus a national top-10 finish. I tell stories through both pixels and code.</p>
+                <a class="btn btn-primary" href="artwork.html">See my artwork <i data-lucide="image"></i></a>
+            </div>
+            <div class="about-photo media-fallback" data-fallback="Portrait">
+                <img src="pastoral.jpg" alt="Portrait of Yance Lean Pastoral" loading="lazy" decoding="async">
+            </div>
+        </div>
+    </section>
+
+    <!-- Works / Arduino Projects -->
+    <section class="section section-dark" id="works">
+        <h2 class="section-title">Works</h2>
+        <p class="section-sub">Hardware meets software</p>
+        <div class="grid-2">
+
+            <article class="card">
+                <div class="card-icon card-icon-green"><i data-lucide="sprout"></i></div>
+                <h3>Solar Powered Hydroponic System</h3>
+                <p>Sustainable agriculture solution with automated temperature control and solar energy integration.</p>
+                <ul class="feature-list">
+                    <li><i data-lucide="sun"></i>Solar-powered sustainable energy</li>
+                    <li><i data-lucide="thermometer"></i>Automated temperature control</li>
+                    <li><i data-lucide="droplets"></i>Hydroponic nutrient management</li>
+                    <li><i data-lucide="activity"></i>Real-time monitoring system</li>
+                </ul>
+                <div class="tags">
+                    <span class="tag">Arduino</span>
+                    <span class="tag">Solar Panel</span>
+                    <span class="tag">Temp Sensor</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon card-icon-purple"><i data-lucide="bird"></i></div>
+                <h3>Bird Detector with Repellant</h3>
+                <p>Smart crop protection system with automated bird detection and eco-friendly repellant mechanism.</p>
+                <ul class="feature-list">
+                    <li><i data-lucide="eye"></i>Automated bird detection</li>
+                    <li><i data-lucide="volume-2"></i>Sound-based repellant system</li>
+                    <li><i data-lucide="shield-check"></i>Crop protection solution</li>
+                    <li><i data-lucide="leaf"></i>Eco-friendly approach</li>
+                </ul>
+                <div class="tags">
+                    <span class="tag">Arduino</span>
+                    <span class="tag">Sensor</span>
+                    <span class="tag">Speaker</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section section-dark" id="achievements">
+        <h2 class="section-title">Achievements</h2>
+        <p class="section-sub">Winning moments behind the lens</p>
+
+        <div class="grid-2">
+            <figure class="photo-frame media-fallback" data-fallback="Award-winning photograph">
+                <img src="winning1.jpg" alt="Award-winning photojournalism entry" loading="lazy" decoding="async">
+                <figcaption><i data-lucide="trophy"></i> Championship Shot</figcaption>
+            </figure>
+            <figure class="photo-frame media-fallback" data-fallback="Photojournalism portfolio">
+                <img src="winning2.jpg" alt="Photojournalism competition photograph" loading="lazy" decoding="async">
+                <figcaption><i data-lucide="award"></i> Award-Winning Capture</figcaption>
+            </figure>
+        </div>
+
+        <div class="grid-4">
+            <div class="card card-plain">
+                <p class="stat gold">3&times;</p>
+                <h3>District Champion</h3>
+                <p>Won the district photojournalism competition three consecutive times.</p>
+            </div>
+            <div class="card card-plain">
+                <p class="stat">Top 6 &amp; 9</p>
+                <h3>Division Level</h3>
+                <p>Ranked among the top contenders in two division contests.</p>
+            </div>
+            <div class="card card-plain">
+                <p class="stat gold">1st</p>
+                <h3>Regional Champion</h3>
+                <p>Championship title at the regional photojournalism competition.</p>
+            </div>
+            <div class="card card-plain">
+                <p class="stat gold">Top 10</p>
+                <h3>National Level</h3>
+                <p>Among the elite top 10 photojournalists in the nation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid-5">
+            <div class="card skill"><i data-lucide="zap" class="skill-icon c-yellow"></i><h3>Arduino C/C++</h3></div>
+            <div class="card skill"><i data-lucide="globe" class="skill-icon c-blue"></i><h3>HTML/CSS</h3></div>
+            <div class="card skill"><i data-lucide="code" class="skill-icon c-yellow"></i><h3>JavaScript</h3></div>
+            <div class="card skill"><i data-lucide="palette" class="skill-icon c-purple"></i><h3>UI/UX Design</h3></div>
+            <div class="card skill"><i data-lucide="camera" class="skill-icon c-amber"></i><h3>Photojournalism</h3></div>
+        </div>
+    </section>
+
+    <!-- Freelance -->
+    <section class="section section-center" id="freelance">
+        <h2 class="section-title">Open for Freelance &amp; Collaboration</h2>
+        <p class="section-sub">I help businesses and brands establish a strong online presence through modern, responsive websites. I also create custom Arduino solutions for automation and IoT projects — and capture stories through the lens as a competitive photojournalist.</p>
+        <div class="tags tags-center">
+            <span class="tag"><i data-lucide="globe"></i> Web Development</span>
+            <span class="tag"><i data-lucide="cpu"></i> Arduino &amp; IoT</span>
+            <span class="tag"><i data-lucide="camera"></i> Photography</span>
+        </div>
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-sub">Have a project in mind? Send me a message and I'll get back to you ASAP.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+            <label class="form-field">
+                <span>Your name</span>
+                <input type="text" name="name" placeholder="e.g. Alex Santos" autocomplete="name" required>
+            </label>
+            <label class="form-field">
+                <span>Subject</span>
+                <input type="text" name="subject" placeholder="What can I help with?" required>
+            </label>
+            <label class="form-field">
+                <span>Your message</span>
+                <textarea name="message" rows="5" placeholder="Tell me a little about your project..." required></textarea>
+            </label>
+            <p id="contactStatus" class="contact-status" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-wide">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <p><strong>Yance Lean Pastoral</strong> &mdash; Arduino Dev &bull; Web Dev &bull; Photojournalist</p>
+        <p class="fine">&copy; 2026 Yance Lean Pastoral. All rights reserved.</p>
+    </footer>
+
+</div>
+
+<script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
