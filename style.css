@@ -420,6 +420,7 @@ a {
     font-family: 'Tritopani', cursive;
     font-size: clamp(30px, 3.8vw, 48px);
     font-weight: 400;
+    font-variant-ligatures: common-ligatures contextual;
     letter-spacing: 0;
     line-height: 1;
 }
