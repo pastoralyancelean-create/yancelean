@@ -417,9 +417,9 @@ a {
 .hero-title {
     margin: 0;
     color: var(--ink);
-    font-family: 'Tritopani', cursive;
+    font-family: 'Dancing Script', cursive;
     font-size: clamp(30px, 3.8vw, 48px);
-    font-weight: 400;
+    font-weight: 600;
     font-variant-ligatures: common-ligatures contextual;
     letter-spacing: 0;
     line-height: 1;
