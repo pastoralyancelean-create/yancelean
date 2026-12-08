@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Artwork gallery of Yance Lean Pastoral — a minimalist carousel of selected pieces.">
+<meta name="theme-color" content="#0c1624">
+<meta property="og:title" content="Artwork — Yance Lean Pastoral">
+<meta property="og:description" content="A carousel of selected artwork by Yance Lean Pastoral.">
+<meta property="og:type" content="website">
+<title>Artwork — Yance Lean Pastoral</title>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-artwork">
+
+<div id="progressBar"></div>
+
+<div class="page">
+
+    <header class="site-nav">
+        <nav id="primaryNav" aria-label="Main navigation">
+            <a href="index.html#home">HOME</a>
+            <a href="index.html#about">ABOUT</a>
+            <a href="index.html#works">WORKS</a>
+            <a href="artwork.html" aria-current="page">ARCHIVE</a>
+            <a href="index.html#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="section section-tight artwork-section">
+        <h1 class="section-title">Artworks</h1>
+        <p class="section-sub">A visual archive of selected pieces. Drag, swipe, or use the controls to browse.</p>
+
+        <article class="artwork-board">
+            <header class="artwork-board-head">
+                <span><i aria-hidden="true"></i> SELECTED ARCHIVE</span>
+                <span>VISUAL WORK / 2026</span>
+            </header>
+
+            <div class="carousel" id="artworkCarousel" role="region" aria-roledescription="carousel" aria-label="Artwork gallery">
+                <button class="carousel-arrow carousel-prev" id="carouselPrev" type="button" aria-label="Previous artwork">
+                    <i data-lucide="chevron-left"></i>
+                </button>
+
+                <div class="carousel-track" id="carouselTrack">
+                    <figure class="carousel-slide media-fallback" data-fallback="Artwork 1">
+                        <img src="photo1.jpg" alt="Artwork piece 1" loading="eager" decoding="async">
+                    </figure>
+                    <figure class="carousel-slide media-fallback" data-fallback="Artwork 2">
+                        <img src="photo2.jpg" alt="Artwork piece 2" loading="eager" decoding="async">
+                    </figure>
+                    <figure class="carousel-slide media-fallback" data-fallback="Artwork 3">
+                        <img src="photo3.jpg" alt="Artwork piece 3" loading="eager" decoding="async">
+                    </figure>
+                    <figure class="carousel-slide media-fallback" data-fallback="Artwork 4">
+                        <img src="photo4.jpg" alt="Artwork piece 4" loading="eager" decoding="async">
+                    </figure>
+                    <figure class="carousel-slide media-fallback" data-fallback="Artwork 5">
+                        <img src="photo5.jpg" alt="Artwork piece 5" loading="eager" decoding="async">
+                    </figure>
+                </div>
+
+                <button class="carousel-arrow carousel-next" id="carouselNext" type="button" aria-label="Next artwork">
+                    <i data-lucide="chevron-right"></i>
+                </button>
+
+                <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Choose artwork"></div>
+
+                <p class="carousel-counter" id="carouselCounter" aria-live="polite">1 / 5</p>
+            </div>
+
+            <footer class="artwork-board-foot">
+                <span>DRAG OR SWIPE TO BROWSE</span>
+                <span>01 — 05 / SELECTED WORK</span>
+            </footer>
+        </article>
+
+        <a href="index.html" class="btn btn-ghost btn-back"><i data-lucide="arrow-left"></i> Back to portfolio</a>
+    </section>
+
+    <footer class="site-footer">
+        <p><strong>Yance Lean Pastoral</strong> &mdash; Arduino Dev &bull; Web Dev &bull; Photojournalist</p>
+        <p class="fine">&copy; 2026 Yance Lean Pastoral. All rights reserved.</p>
+    </footer>
+
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

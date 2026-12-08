@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yance Lean Pastoral — Arduino and web developer, IoT enthusiast, and award-winning photojournalist.">
+<meta name="theme-color" content="#0c1624">
+<meta property="og:title" content="Yance Lean Pastoral — Developer & Photojournalist">
+<meta property="og:description" content="I build useful things with code, circuits, and a camera.">
+<meta property="og:type" content="website">
+<title>Yance Lean Pastoral — Developer & Photojournalist</title>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="progressBar"></div>
+
+<div class="page">
+
+    <!-- Navigation -->
+    <header class="site-nav">
+        <nav id="primaryNav" aria-label="Main navigation">
+            <a href="#home" aria-current="page">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#works">WORKS</a>
+            <a href="artwork.html">ARCHIVE</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Yance Lean Pastoral portfolio">
+        <div class="hero-gallery" id="heroGallery" role="region" aria-roledescription="carousel" aria-label="Selected artwork carousel" tabindex="0">
+            <div class="hero-orbit" id="heroOrbit">
+                <figure class="hero-artwork" style="--index: 0; --tilt: -7deg">
+                    <img src="photo1.jpg" alt="Artwork by Yance Lean Pastoral, piece 1" fetchpriority="high" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open artwork 1 preview" title="Double-click to enlarge">
+                </figure>
+                <figure class="hero-artwork" style="--index: 1; --tilt: 5deg">
+                    <img src="photo2.jpg" alt="Artwork by Yance Lean Pastoral, piece 2" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open artwork 2 preview" title="Double-click to enlarge">
+                </figure>
+                <figure class="hero-artwork" style="--index: 2; --tilt: -4deg">
+                    <img src="photo3.jpg" alt="Artwork by Yance Lean Pastoral, piece 3" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open artwork 3 preview" title="Double-click to enlarge">
+                </figure>
+                <figure class="hero-artwork" style="--index: 3; --tilt: 7deg">
+                    <img src="photo4.jpg" alt="Artwork by Yance Lean Pastoral, piece 4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open artwork 4 preview" title="Double-click to enlarge">
+                </figure>
+                <figure class="hero-artwork" style="--index: 4; --tilt: -5deg">
+                    <img src="photo5.jpg" alt="Artwork by Yance Lean Pastoral, piece 5" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open artwork 5 preview" title="Double-click to enlarge">
+                </figure>
+            </div>
+        </div>
+
+        <div class="hero-copy">
+            <h1 class="hero-title">Pastoral</h1>
+        </div>
+        <p class="hero-roles">ARDUINO &amp; WEB DEVELOPER<br>PHOTOJOURNALIST</p>
+    </section>
+
+    <dialog class="hero-photo-dialog" id="heroPhotoDialog" aria-label="Artwork preview">
+        <img class="hero-photo-preview" alt="">
+        <button class="hero-photo-close" id="heroPhotoClose" type="button" aria-label="Close photo preview">
+            <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+    </dialog>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+        <div class="about-heading">
+            <p class="eyebrow">PROFILE FILE 001</p>
+            <h2 class="section-title">About <span>me</span></h2>
+        </div>
+        <div class="about-stack">
+            <article class="about-card">
+                <header class="about-card-head">
+                    <span>PERSONAL DOSSIER / 001</span>
+                    <span>PROFILE • 2026</span>
+                </header>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 class="about-name">Yance Lean Pastoral</h3>
+                        <p>I'm a passionate Arduino developer and web developer. I specialize in creating embedded systems and IoT projects using Arduino Uno — from automation systems to sensor-based projects, I bring hardware to life with code.</p>
+                        <p>I also craft modern, responsive websites with smooth animations, clean UI, and optimized performance. I combine my skills in hardware and software to create innovative solutions.</p>
+                        <p>Beyond the code, I'm an <strong>award-winning photojournalist</strong> with multiple district and regional titles, plus a national top-10 finish. I tell stories through both pixels and code.</p>
+                        <div class="about-social-links" aria-label="Connect with Yance Lean Pastoral">
+                            <a class="tag" href="https://www.instagram.com/liiyansi/" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="camera"></i> @liiyansi
+                            </a>
+                            <a class="tag" href="https://web.facebook.com/leanyance" target="_blank" rel="noopener noreferrer">
+                                <i data-lucide="globe"></i> Yance Lean
+                            </a>
+                            <a class="tag" href="mailto:pastoralyancelean@gmail.com">
+                                <i data-lucide="mail"></i> pastoralyancelean@gmail.com
+                            </a>
+                        </div>
+                        <a class="btn btn-primary" href="#skills">Explore my skillset <i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                    <div class="about-photo media-fallback" data-fallback="Portrait">
+                        <img src="angas.jpg" alt="Portrait of Yance Lean Pastoral" loading="eager" decoding="async">
+                    </div>
+                </div>
+                <footer class="about-card-foot">
+                    <span>CREATIVE &bull; TECHNICAL &bull; STORYTELLER</span>
+                    <a href="#achievements">VIEW ACHIEVEMENTS <i data-lucide="arrow-up-right"></i></a>
+                </footer>
+            </article>
+        </div>
+    </section>
+
+    <!-- Works / Arduino Projects -->
+    <section class="section section-dark" id="works">
+        <h2 class="section-title">Works</h2>
+        <p class="section-sub">Hardware meets software</p>
+        <div class="grid-2 projects-grid">
+
+            <article class="project-flip-card project-flip-card--featured">
+                <div class="project-flip-inner">
+                    <div class="project-flip-face project-flip-front card project-card smart-sort-card">
+                        <div class="smart-sort-copy">
+                            <p class="smart-sort-meta">
+                                <span>01 / Featured project</span>
+                                <span>Arduino &bull; Sustainability</span>
+                            </p>
+                            <button class="project-flip-toggle project-flip-toggle--front" type="button" aria-controls="project-back-smart-sort" aria-expanded="false" aria-label="Show SMART SORT project details">
+                                <span>FLIP FOR PROJECT NOTES</span><i data-lucide="rotate-cw" aria-hidden="true"></i>
+                            </button>
+                            <h3>SMART SORT</h3>
+                            <p>A solar-powered smart bin built with Arduino and sensors. It identifies each item as wet waste, paper, or a can, then routes it to the right compartment.</p>
+                            <ul class="feature-list">
+                                <li><i data-lucide="scan-eye"></i>Identifies wet waste, paper, and cans</li>
+                                <li><i data-lucide="cpu"></i>Arduino-powered sensor sorting</li>
+                                <li><i data-lucide="sun"></i>Solar-powered operation</li>
+                            </ul>
+                            <div class="tags">
+                                <span class="tag">Arduino</span>
+                                <span class="tag">Sensors</span>
+                                <span class="tag">Solar Powered</span>
+                            </div>
+                        </div>
+                        <div class="smart-sort-display" aria-hidden="true">
+                            <div class="sort-display-header">
+                                <span>INPUT MATERIAL</span>
+                                <span class="sort-status"><span></span> READY</span>
+                            </div>
+                            <div class="sort-compartments">
+                                <div class="sort-compartment">
+                                    <span class="sort-compartment-icon"><i data-lucide="droplets"></i></span>
+                                    <span class="sort-index">01</span>
+                                    <strong>WET</strong>
+                                    <small>Waste</small>
+                                </div>
+                                <div class="sort-compartment">
+                                    <span class="sort-compartment-icon"><i data-lucide="file-text"></i></span>
+                                    <span class="sort-index">02</span>
+                                    <strong>PAPER</strong>
+                                    <small>Recyclable</small>
+                                </div>
+                                <div class="sort-compartment">
+                                    <span class="sort-compartment-icon"><i data-lucide="package"></i></span>
+                                    <span class="sort-index">03</span>
+                                    <strong>CAN</strong>
+                                    <small>Recyclable</small>
+                                </div>
+                            </div>
+                            <div class="sort-display-footer">
+                                <span>ARDUINO CONTROL</span>
+                                <i data-lucide="arrow-right"></i>
+                                <span>RIGHT BIN</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-flip-face project-flip-back project-flip-back--featured" id="project-back-smart-sort" aria-hidden="true">
+                        <div class="project-back-print project-back-print--sort" aria-hidden="true">
+                            <p class="project-back-print-meta"><span>SMART SORT</span><span>01 / INPUT</span></p>
+                            <div class="project-back-sort-grid">
+                                <span><i data-lucide="droplets"></i>WET</span>
+                                <span><i data-lucide="file-text"></i>PAPER</span>
+                                <span><i data-lucide="package"></i>CAN</span>
+                            </div>
+                            <p class="project-back-print-foot">SENSOR ROUTING / SOLAR POWER</p>
+                        </div>
+
+                        <div class="project-back-copy">
+                            <p class="project-back-eyebrow">01 / SYSTEM BLUEPRINT</p>
+                            <h3>SMART SORT</h3>
+                            <p>Sensor-based recognition sorts wet waste, paper, and cans into the matching compartment. Arduino controls the sorting sequence, with solar power supporting the system.</p>
+                            <div class="project-back-specs">
+                                <span>INPUT<strong>Waste item</strong></span>
+                                <span>CONTROL<strong>Arduino</strong></span>
+                                <span>POWER<strong>Solar</strong></span>
+                            </div>
+                            <button class="project-flip-toggle project-flip-toggle--back" type="button" aria-controls="project-back-smart-sort" aria-expanded="false" aria-label="Return to SMART SORT overview" disabled>
+                                <span>BACK TO OVERVIEW</span><i data-lucide="rotate-cw" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-flip-card">
+                <div class="project-flip-inner">
+                    <div class="project-flip-face project-flip-front card project-card">
+                        <p class="project-meta"><span>02 / FIELD SYSTEM</span><span>ARDUINO</span></p>
+                        <button class="project-flip-toggle project-flip-toggle--front" type="button" aria-controls="project-back-hydroponic" aria-expanded="false" aria-label="Show hydroponic system details">
+                            <span>FLIP FOR PROJECT NOTES</span><i data-lucide="rotate-cw" aria-hidden="true"></i>
+                        </button>
+                        <div class="card-icon card-icon-blue"><i data-lucide="sprout"></i></div>
+                        <h3>Solar Powered Hydroponic System</h3>
+                        <p>Sustainable agriculture solution with automated temperature control and solar energy integration.</p>
+                        <ul class="feature-list">
+                            <li><i data-lucide="sun"></i>Solar-powered sustainable energy</li>
+                            <li><i data-lucide="thermometer"></i>Automated temperature control</li>
+                            <li><i data-lucide="droplets"></i>Hydroponic nutrient management</li>
+                            <li><i data-lucide="activity"></i>Real-time monitoring system</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Solar Panel</span>
+                            <span class="tag">Temp Sensor</span>
+                        </div>
+                    </div>
+
+                    <div class="project-flip-face project-flip-back" id="project-back-hydroponic" aria-hidden="true">
+                        <div class="project-back-print project-back-print--hydroponic" aria-hidden="true">
+                            <p class="project-back-print-meta"><span>FIELD SYSTEM</span><span>02 / GROW</span></p>
+                            <div class="project-back-illustration">
+                                <i data-lucide="sprout"></i>
+                                <i data-lucide="sun"></i>
+                            </div>
+                            <p class="project-back-print-foot">SUNLIGHT / WATER / GROWTH</p>
+                        </div>
+
+                        <div class="project-back-copy">
+                            <p class="project-back-eyebrow">02 / CONTROLLED GROWING</p>
+                            <h3>Solar Powered Hydroponic System</h3>
+                            <p>A solar-assisted growing setup that monitors temperature and supports hydroponic nutrient management for a more controlled growing environment.</p>
+                            <div class="project-back-specs">
+                                <span>ENERGY<strong>Solar</strong></span>
+                                <span>MONITOR<strong>Temperature</strong></span>
+                                <span>GROW<strong>Hydroponic</strong></span>
+                            </div>
+                            <button class="project-flip-toggle project-flip-toggle--back" type="button" aria-controls="project-back-hydroponic" aria-expanded="false" aria-label="Return to hydroponic system overview" disabled>
+                                <span>BACK TO OVERVIEW</span><i data-lucide="rotate-cw" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-flip-card">
+                <div class="project-flip-inner">
+                    <div class="project-flip-face project-flip-front card project-card">
+                        <p class="project-meta"><span>03 / AUTOMATION</span><span>SMART SENSING</span></p>
+                        <button class="project-flip-toggle project-flip-toggle--front" type="button" aria-controls="project-back-bird" aria-expanded="false" aria-label="Show bird detector details">
+                            <span>FLIP FOR PROJECT NOTES</span><i data-lucide="rotate-cw" aria-hidden="true"></i>
+                        </button>
+                        <div class="card-icon card-icon-navy"><i data-lucide="bird"></i></div>
+                        <h3>Bird Detector with Repellant</h3>
+                        <p>Smart crop protection system with automated bird detection and eco-friendly repellant mechanism.</p>
+                        <ul class="feature-list">
+                            <li><i data-lucide="eye"></i>Automated bird detection</li>
+                            <li><i data-lucide="volume-2"></i>Sound-based repellant system</li>
+                            <li><i data-lucide="shield-check"></i>Crop protection solution</li>
+                            <li><i data-lucide="leaf"></i>Eco-friendly approach</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Sensor</span>
+                            <span class="tag">Speaker</span>
+                        </div>
+                    </div>
+
+                    <div class="project-flip-face project-flip-back" id="project-back-bird" aria-hidden="true">
+                        <div class="project-back-print project-back-print--bird" aria-hidden="true">
+                            <p class="project-back-print-meta"><span>SMART SENSING</span><span>03 / PROTECT</span></p>
+                            <div class="project-back-illustration">
+                                <i data-lucide="bird"></i>
+                                <i data-lucide="volume-2"></i>
+                            </div>
+                            <p class="project-back-print-foot">DETECT / ALERT / PROTECT</p>
+                        </div>
+
+                        <div class="project-back-copy">
+                            <p class="project-back-eyebrow">03 / CROP PROTECTION</p>
+                            <h3>Bird Detector with Repellant</h3>
+                            <p>Sensor-based bird detection activates a sound deterrent to help protect crops, using an automated and eco-friendly approach.</p>
+                            <div class="project-back-specs">
+                                <span>INPUT<strong>Sensor</strong></span>
+                                <span>RESPONSE<strong>Sound</strong></span>
+                                <span>GOAL<strong>Crop safety</strong></span>
+                            </div>
+                            <button class="project-flip-toggle project-flip-toggle--back" type="button" aria-controls="project-back-bird" aria-expanded="false" aria-label="Return to bird detector overview" disabled>
+                                <span>BACK TO OVERVIEW</span><i data-lucide="rotate-cw" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section section-dark" id="achievements">
+        <h2 class="section-title">Achievements</h2>
+        <p class="section-sub">Winning moments behind the lens</p>
+
+        <div class="grid-2 achievement-photos">
+            <figure class="photo-frame media-fallback" data-fallback="Award-winning photograph">
+                <div class="photo-frame-head"><span>01 / DISTRICT WIN</span><span>PHOTOJOURNALISM</span></div>
+                <img src="winning1.jpg" alt="Award-winning photojournalism entry" loading="eager" decoding="async">
+                <figcaption><i data-lucide="trophy"></i> Championship Shot</figcaption>
+            </figure>
+            <figure class="photo-frame media-fallback" data-fallback="Photojournalism portfolio">
+                <div class="photo-frame-head"><span>02 / REGIONAL</span><span>PHOTOJOURNALISM</span></div>
+                <img src="winning2.jpg" alt="Photojournalism competition photograph" loading="eager" decoding="async">
+                <figcaption><i data-lucide="award"></i> Award-Winning Capture</figcaption>
+            </figure>
+        </div>
+
+        <div class="grid-4 achievement-deck">
+            <div class="achievement-card">
+                <button class="achievement-card-toggle" type="button" aria-expanded="false" aria-controls="achievement-record-district" aria-label="Open District Champion details">
+                    <span class="achievement-card-inner">
+                        <span class="achievement-face achievement-face-front" data-rank="01" data-suit="♠">
+                            <span class="achievement-meta"><span>PHOTOJOURNALISM</span><span>AWARD</span></span>
+                            <span class="achievement-card-watermark" aria-hidden="true">♠</span>
+                            <span class="achievement-stat">3&times;</span>
+                            <span class="achievement-title">District Champion</span>
+                            <span class="achievement-card-hint">TURN CARD <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                        <span class="achievement-face achievement-face-back" id="achievement-record-district" data-suit="♠" aria-hidden="true">
+                            <span class="achievement-meta"><span>01 / DISTRICT</span><span>RECORD</span></span>
+                            <span class="achievement-title">District Champion</span>
+                            <span class="achievement-description">Won the district photojournalism competition three consecutive times.</span>
+                            <span class="achievement-card-hint">TURN BACK <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <div class="achievement-card">
+                <button class="achievement-card-toggle" type="button" aria-expanded="false" aria-controls="achievement-record-division" aria-label="Open Division Level details">
+                    <span class="achievement-card-inner">
+                        <span class="achievement-face achievement-face-front" data-rank="02" data-suit="♦">
+                            <span class="achievement-meta"><span>PHOTOJOURNALISM</span><span>AWARD</span></span>
+                            <span class="achievement-card-watermark" aria-hidden="true">♦</span>
+                            <span class="achievement-stat">Top 6 &amp; 9</span>
+                            <span class="achievement-title">Division Level</span>
+                            <span class="achievement-card-hint">TURN CARD <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                        <span class="achievement-face achievement-face-back" id="achievement-record-division" data-suit="♦" aria-hidden="true">
+                            <span class="achievement-meta"><span>02 / DIVISION</span><span>RECORD</span></span>
+                            <span class="achievement-title">Division Level</span>
+                            <span class="achievement-description">Ranked among the top contenders in two division contests.</span>
+                            <span class="achievement-card-hint">TURN BACK <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <div class="achievement-card">
+                <button class="achievement-card-toggle" type="button" aria-expanded="false" aria-controls="achievement-record-regional" aria-label="Open Regional Champion details">
+                    <span class="achievement-card-inner">
+                        <span class="achievement-face achievement-face-front" data-rank="03" data-suit="♣">
+                            <span class="achievement-meta"><span>PHOTOJOURNALISM</span><span>AWARD</span></span>
+                            <span class="achievement-card-watermark" aria-hidden="true">♣</span>
+                            <span class="achievement-stat">1st</span>
+                            <span class="achievement-title">Regional Champion</span>
+                            <span class="achievement-card-hint">TURN CARD <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                        <span class="achievement-face achievement-face-back" id="achievement-record-regional" data-suit="♣" aria-hidden="true">
+                            <span class="achievement-meta"><span>03 / REGIONAL</span><span>RECORD</span></span>
+                            <span class="achievement-title">Regional Champion</span>
+                            <span class="achievement-description">Championship title at the regional photojournalism competition.</span>
+                            <span class="achievement-card-hint">TURN BACK <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <div class="achievement-card">
+                <button class="achievement-card-toggle" type="button" aria-expanded="false" aria-controls="achievement-record-national" aria-label="Open National Level details">
+                    <span class="achievement-card-inner">
+                        <span class="achievement-face achievement-face-front" data-rank="04" data-suit="♥">
+                            <span class="achievement-meta"><span>PHOTOJOURNALISM</span><span>AWARD</span></span>
+                            <span class="achievement-card-watermark" aria-hidden="true">♥</span>
+                            <span class="achievement-stat">Top 10</span>
+                            <span class="achievement-title">National Level</span>
+                            <span class="achievement-card-hint">TURN CARD <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                        <span class="achievement-face achievement-face-back" id="achievement-record-national" data-suit="♥" aria-hidden="true">
+                            <span class="achievement-meta"><span>04 / NATIONAL</span><span>RECORD</span></span>
+                            <span class="achievement-title">National Level</span>
+                            <span class="achievement-description">Among the elite top 10 photojournalists in the nation.</span>
+                            <span class="achievement-card-hint">TURN BACK <i data-lucide="rotate-cw" aria-hidden="true"></i></span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid-5">
+            <div class="card skill"><i data-lucide="zap" class="skill-icon c-blue"></i><h3>Arduino C/C++</h3></div>
+            <div class="card skill"><i data-lucide="globe" class="skill-icon c-blue"></i><h3>HTML/CSS</h3></div>
+            <div class="card skill"><i data-lucide="code" class="skill-icon c-blue"></i><h3>JavaScript</h3></div>
+            <div class="card skill"><i data-lucide="palette" class="skill-icon c-sky"></i><h3>UI/UX Design</h3></div>
+            <div class="card skill"><i data-lucide="camera" class="skill-icon c-blue"></i><h3>Photojournalism</h3></div>
+        </div>
+    </section>
+
+    <!-- Freelance -->
+    <section class="section section-center" id="freelance">
+        <h2 class="section-title">Open for Freelance &amp; Collaboration</h2>
+        <p class="section-sub">I help businesses and brands establish a strong online presence through modern, responsive websites. I also create custom Arduino solutions for automation and IoT projects — and capture stories through the lens as a competitive photojournalist.</p>
+        <div class="tags tags-center">
+            <span class="tag"><i data-lucide="globe"></i> Web Development</span>
+            <span class="tag"><i data-lucide="cpu"></i> Arduino &amp; IoT</span>
+            <span class="tag"><i data-lucide="camera"></i> Photography</span>
+        </div>
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-sub">Have a project in mind? Send me a message and I'll get back to you ASAP.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+            <label class="form-field">
+                <span>Your name</span>
+                <input type="text" name="name" placeholder="e.g. Alex Santos" autocomplete="name" required>
+            </label>
+            <label class="form-field">
+                <span>Subject</span>
+                <input type="text" name="subject" placeholder="What can I help with?" required>
+            </label>
+            <label class="form-field">
+                <span>Your message</span>
+                <textarea name="message" rows="5" placeholder="Tell me a little about your project..." required></textarea>
+            </label>
+            <p id="contactStatus" class="contact-status" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary btn-wide">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <p><strong>Yance Lean Pastoral</strong> &mdash; Arduino Dev &bull; Web Dev &bull; Photojournalist</p>
+        <p class="fine">&copy; 2026 Yance Lean Pastoral. All rights reserved.</p>
+    </footer>
+
+</div>
+
+<script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
